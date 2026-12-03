@@ -1,1 +1,1 @@
-SNOW = False
+SNOW = True
